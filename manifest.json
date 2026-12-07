@@ -1,0 +1,29 @@
+{
+  "slug": "nuvemguard-pix-margem-certa",
+  "name": "NuvemGuard PIX Margem Certa",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • Pagamentos e Margens de Lucro",
+  "pitch_summary": "Calcula automaticamente o desconto progressivo ideal para pagamentos via PIX vs. parcelamento no cartão, garantindo que taxas de gateway e adquirentes nunca corroiam a margem líquida do lojista em pedidos de alto volume.",
+  "price_display": "R$ 97,00/mês",
+  "actions": [
+    "calculate_pix_discount_threshold",
+    "sync_product_net_margins",
+    "trigger_checkout_fee_reconciliation"
+  ],
+  "sample_payload": {
+    "store_id": 984521,
+    "order_id": "ORD-2026-9981",
+    "gross_amount_brl": 450.0,
+    "payment_method": "pix",
+    "gateway_fee_percent": 0.99,
+    "target_minimum_margin_percent": 18.5,
+    "apply_dynamic_discount": true
+  },
+  "scopes": [
+    "read_products",
+    "write_products",
+    "read_orders",
+    "write_orders"
+  ],
+  "payment_url": "https://buy.stripe.com/cNi3cx8g97CaaWoawj9N514"
+}
